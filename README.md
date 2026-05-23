@@ -1,3 +1,3 @@
 ## Titanic ML project.  
-### practise work  
-Trying to figure out every function and preparing myself for the next complicated projects.
+### practice work  
+I am trying to figure out every function and prepare myself for the next complicated, real world projects.
